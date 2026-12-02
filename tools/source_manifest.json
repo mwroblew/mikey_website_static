@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "checked": "2026-12-01",
+  "date": "2026-12-02",
+  "checked": "2026-12-02",
   "files": [
     {
       "file": "raw/GDP.csv",
@@ -16,8 +16,8 @@
     },
     {
       "file": "raw/USREC.csv",
-      "bytes": 26842,
-      "sha256": "7d28698513be7460870afa883c2325d3502ddaecd6b1e781ed5f655126341b44",
+      "bytes": 26855,
+      "sha256": "30b9e2eab8edc85be57f44080107f65f21b48efc05cb74a81066f4efa8bf0b2c",
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USREC"
     },
     {
